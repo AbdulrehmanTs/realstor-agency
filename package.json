@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npx tailwindcss -i ./src/assets/css/style.css -o ./src/assets/css/tailwind.css --watch"
+    "start": "node init && npx tailwindcss -i ./src/assets/css/style.css -o ./src/assets/css/tailwind.css --watch"
   },
   "author": "",
   "license": "ISC",
